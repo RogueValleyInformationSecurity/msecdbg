@@ -1,0 +1,16 @@
+# Build outputs
+MSECDbgExts/Publish/
+MSECDbgExts/Source/Win32Debug/
+MSECDbgExts/Source/Win32Release/
+MSECDbgExts/Source/x64Debug/
+MSECDbgExts/Source/x64Release/
+
+# Visual Studio files
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+.vs/

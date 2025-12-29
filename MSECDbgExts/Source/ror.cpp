@@ -74,7 +74,7 @@ DWORD GetHash(char* apiName, unsigned int n, bool fXor)
 //
 BOOL ScanExportTableForHash(char* dllName, DWORD dwRotationCount, DWORD dwHashValue, char* OUT outBuffer, bool fXor, bool fModuleAndFunction)
 {
-    #define RVA(offset) ((DWORD)h+(offset))
+    #define RVA(offset) ((ULONG_PTR)h+(offset))
 
     HMODULE h = LoadLibraryA(dllName);
 
