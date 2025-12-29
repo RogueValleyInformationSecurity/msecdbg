@@ -21,19 +21,23 @@ Microsoft Public License (Ms-PL). See [license.txt](MSECDbgExts/license.txt).
 ## Building
 
 ### Requirements
-- Visual Studio 2012 or later
-- Windows Debugger SDK (from Windows SDK or WinDbg installation)
+- Visual Studio 2022 (or later with v143 toolset)
+- Windows 10 SDK (included with Visual Studio)
 
-### Setup
-Set the `DEBUGGER_ROOT` environment variable to your Windows Debugger SDK directory:
-```cmd
-set DEBUGGER_ROOT=C:\Program Files (x86)\Windows Kits\10\Debuggers
-```
-
-### Build
+### Build from Visual Studio
 Open `MSECDbgExts\MSECExtensions.sln` in Visual Studio and build the desired configuration (Debug/Release, Win32/x64).
 
-Output: `MSECDbgExts\Publish\Components\{platform}\{config}\MSEC.dll`
+### Build from Command Line
+```cmd
+# Open Developer Command Prompt for VS 2022, then:
+cd MSECDbgExts
+msbuild MSECExtensions.sln /p:Configuration=Release /p:Platform=x64
+msbuild MSECExtensions.sln /p:Configuration=Release /p:Platform=Win32
+```
+
+### Output
+- x64: `MSECDbgExts\Publish\Components\x64\Release\MSEC.dll`
+- x86: `MSECDbgExts\Publish\Components\x86\Release\MSEC.dll`
 
 ## Installation
 
